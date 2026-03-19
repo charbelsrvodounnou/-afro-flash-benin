@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AfroFlash Bénin | L'info qui pulse au rythme du Bénin</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="navbar-custom sticky-top">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-8 col-md-7 d-flex align-items-center">
+            <a href="#" class="navbar-brand-custom">
+              <div class="logo-icon"></div>
+            </a>
+            <nav class="d-none d-md-flex ms-5">
+              <a href="index.html" class="nav-link-custom active">Accueil</a>
+              <a href="actualite.html" class="nav-link-custom">Actualités</a>
+              <a href="Apropos.html" class="nav-link-custom">À propos</a>
+              <a href="contact.html" class="nav-link-custom">Contact</a>
+            </nav>
+          </div>
+          <div
+            class="col-lg-4 col-md-5 d-flex justify-content-end align-items-center gap-3"
+          >
+            <div class="search-box d-none d-lg-flex">
+              <span
+                class="material-symbols-outlined"
+                style="color: var(--primary)"
+                >search</span
+              >
+              <input type="text" placeholder="Rechercher un article..." />
+            </div>
+            <button class="btn-subscribe">S'abonner</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="container py-4">
+        <div class="hero-section">
+          <div class="hero-content">
+            <span class="hero-badge">Direct du 229</span>
+            <h1 class="hero-title">L'info qui pulse au rythme du Bénin</h1>
+            <p class="hero-subtitle">
+              Décryptages, exclusivités et reportages au cœur de l'actualité
+              béninoise.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+              <a class="btn-hero-primary" href="actualite.html"
+                >Voir l'actualité</a
+              >
+              <a class="btn-hero-secondary" href="actualite.html"
+                >Nos reportages</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Section -->
+      <section class="container">
+        <div class="categories-section">
+          <div class="row justify-content-center g-4">
+            <div class="col-6 col-md-2">
+              <div class="category-item">
+                <div class="category-icon">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 2rem"
+                    >account_balance</span
+                  >
+                </div>
+                <span class="category-label">Politique</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="category-item">
+                <div class="category-icon">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 2rem"
+                    >sports_soccer</span
+                  >
+                </div>
+                <span class="category-label">Sport</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="category-item">
+                <div class="category-icon">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 2rem"
+                    >palette</span
+                  >
+                </div>
+                <span class="category-label">Culture</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="category-item">
+                <div class="category-icon">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 2rem"
+                    >trending_up</span
+                  >
+                </div>
+                <span class="category-label">Économie</span>
+              </div>
+            </div>
+            <div class="col-6 col-md-2">
+              <div class="category-item">
+                <div class="category-icon">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 2rem"
+                    >groups</span
+                  >
+                </div>
+                <span class="category-label">Société</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured News Section -->
+      <section class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div class="section-header">
+            <div class="section-line"></div>
+            <h2 class="section-title">À la Une</h2>
+          </div>
+          <a href="actualite.html" class="view-all-link">
+            Tout voir
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <!-- Article 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="article-card">
+              <div
+                class="article-image"
+                style="background-image: url(images/chantier.jpg)"
+              >
+                <span class="article-badge">Politique</span>
+              </div>
+              <div>
+                <div class="article-meta">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 1rem"
+                    >calendar_today</span
+                  >
+                  12 Oct 2025 • 5 min de lecture
+                </div>
+                <h3 class="article-title">
+                  Modernisation de Cotonou : les nouveaux chantiers lancés
+                </h3>
+                <p class="article-excerpt">
+                  Le gouvernement béninois vient de dévoiler la phase 2 du
+                  projet asphaltage pour transformer le visage urbain de la
+                  capitale économique...
+                </p>
+                <a href="#" class="read-more-btn">
+                  Lire plus
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 1rem"
+                    >chevron_right</span
+                  >
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="article-card">
+              <div
+                class="article-image"
+                style="background-image: url(images/equipe.webp)"
+              >
+                <span class="article-badge">Sport</span>
+              </div>
+              <div>
+                <div class="article-meta">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 1rem"
+                    >calendar_today</span
+                  >
+                  11 Oct 2025 • 3 min de lecture
+                </div>
+                <h3 class="article-title">
+                  Guépards du Bénin : La liste finale pour les éliminatoires
+                </h3>
+                <p class="article-excerpt">
+                  Le sélectionneur national a retenu 23 joueurs pour affronter
+                  le Nigeria lors de la prochaine journée décisive des
+                  éliminatoires de la CAN...
+                </p>
+                <a href="#" class="read-more-btn">
+                  Lire plus
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 1rem"
+                    >chevron_right</span
+                  >
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="article-card">
+              <div
+                class="article-image"
+                style="background-image: url(images/culture.jpeg)"
+              >
+                <span class="article-badge">Culture</span>
+              </div>
+              <div>
+                <div class="article-meta">
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 1rem"
+                    >calendar_today</span
+                  >
+                  10 Oct 2025 • 7 min de lecture
+                </div>
+                <h3 class="article-title">
+                  Festival de Porto-Novo : Un succès retentissant
+                </h3>
+                <p class="article-excerpt">
+                  La ville aux sept noms a vibré pendant trois jours au rythme
+                  des masques Zangbéto et des rythmes traditionnels du
+                  patrimoine béninois...
+                </p>
+                <a href="#" class="read-more-btn">
+                  Lire plus
+                  <span
+                    class="material-symbols-outlined"
+                    style="font-size: 1rem"
+                    >chevron_right</span
+                  >
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Section -->
+      <section class="container py-5">
+        <div class="newsletter-section">
+          <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+              <h2 class="newsletter-title">Ne manquez aucune alerte info</h2>
+              <p class="newsletter-text">
+                Recevez le meilleur de l'actualité béninoise directement dans
+                votre boîte mail chaque matin.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <form class="d-flex flex-column flex-sm-row gap-3">
+                <input
+                  type="email"
+                  class="newsletter-input flex-grow-1"
+                  placeholder="votre@email.com"
+                />
+                <button type="submit" class="btn-newsletter">
+                  Je m'inscris
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-4">
+            <div class="footer-logo">
+              <div class="footer-logo-icon">
+                <span class="material-symbols-outlined"> </span>
+              </div>
+            </div>
+            <p class="footer-desc">
+              Le média nouvelle génération pour rester connecté à l'essentiel de
+              l'information au Bénin et en Afrique.
+            </p>
+          </div>
+          <div class="col-6 col-md-2">
+            <h4 class="footer-heading">Explorer</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="actualite.html">Actualités</a></li>
+              <li><a href="Apropos.html">A propos</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3">
+            <h4 class="footer-heading">Liens Utiles</h4>
+            <ul class="footer-links">
+              <li><a href="#">Qui sommes-nous ?</a></li>
+              <li><a href="#">Publicité</a></li>
+              <li><a href="#">Mentions légales</a></li>
+              <li><a href="#">Nous contacter</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <h4 class="footer-heading">Suivez-nous</h4>
+            <div class="d-flex gap-3">
+              <a href="#" class="social-icon">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="#" class="social-icon">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="#" class="social-icon">
+                <i class="bi bi-twitter"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+              <p class="mb-0">© 2026 AfroFlash Bénin. Tous droits réservés.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+              <a href="#">Confidentialité</a>
+              <a href="#">Cookies</a>
+              <a href="#">Accessibilité</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Récupérer tous les liens de navigation
+      const navLinks = document.querySelectorAll(".nav-link-custom");
+
+      // Récupérer le nom du fichier de la page actuelle
+      const currentPage = window.location.pathname.split("/").pop();
+
+      // Parcourir chaque lien
+      navLinks.forEach((link) => {
+        // Retirer la classe active de tous les liens
+        link.classList.remove("active");
+
+        // Récupérer le href du lien
+        const href = link.getAttribute("href");
+
+        // Vérifier si le href correspond à la page actuelle
+        if (
+          href === currentPage ||
+          (currentPage === "" && href === "index.html") ||
+          (currentPage === "index.html" && href === "index.html")
+        ) {
+          // Ajouter la classe active au lien actuel
+          link.classList.add("active");
+        }
+      });
+    </script>
+  </body>
+</html>
